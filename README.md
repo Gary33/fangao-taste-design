@@ -21,20 +21,24 @@
 
 ## 团队成员安装方式
 
-> 本仓库为私有仓库，使用前需先由仓库管理员在 GitHub 仓库 `Settings -> Collaborators` 中添加你的 GitHub 账号并接受邀请。
+本仓库为公开只读仓库，无需登录或申请权限，复制对应命令即可安装与同步更新。
 
-### 方式 1：全局安装（所有项目通用，推荐）
-
-将仓库克隆到你所用 AI 工具的全局 `skills` 目录下即可自动生效：
+### 方式 1：一行命令自动安装（推荐，支持多种 AI 编程工具）
 
 ```bash
-# 通用 Agent Skills 标准路径（支持绝大多数兼容 Agent Skills 规范的工具）
+npx skills add Gary33/fangao-taste-design
+```
+
+### 方式 2：`git clone` 手动安装到全局目录（所有项目通用）
+
+```bash
+# 通用 Agent Skills 标准路径
 git clone https://github.com/Gary33/fangao-taste-design.git ~/.agents/skills/fangao-taste-design
 ```
 
-如果你的工具读取的是其他全局目录（如 `~/.claude/skills/` 或 `~/.gemini/config/skills/`），将目标目录替换即可。
+如果你的工具读取的是其他全局目录（如 `~/.gemini/config/skills/` 或 `~/.claude/skills/`），将目标目录替换即可。
 
-### 方式 2：单项目内嵌（团队随代码仓库共享）
+### 方式 3：单项目内嵌（随代码仓库共享）
 
 ```bash
 git clone https://github.com/Gary33/fangao-taste-design.git .agents/skills/fangao-taste-design
