@@ -1,0 +1,6 @@
+# macOS & Python caches
+.DS_Store
+__pycache__/
+*.py[cod]
+*.swp
+.tmp/

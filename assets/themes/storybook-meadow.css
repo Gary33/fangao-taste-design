@@ -1,0 +1,110 @@
+/* Theme #3: storybook-meadow (缤纷多彩 · 水彩绘本花园)
+ * WCAG 2.1 AA/AAA Verified — Fangao Taste Design v3.2
+ */
+:root[data-theme="storybook-meadow"],
+[data-theme="storybook-meadow"] {
+  /* T0: Palette */
+  --sm-sky: #67D0FC;
+  --sm-sky-calm: #EBF7FF;
+  --sm-paper: #FDF6E7;
+  --sm-paper-warm: #F6EBCE;
+  --sm-frame-sky: #7FC8EC;
+  --sm-frame-gold: #EAC86B;
+  --sm-walnut: #4B3429;
+  --sm-walnut-2: #6B5044;
+  --sm-walnut-sub: #725649;
+  --sm-taupe-line: #C7B2A5;
+  --sm-cobalt: #1C5AC4;
+  --sm-meadow-top: #45A124;
+  --sm-meadow-cta: #2E7D17;
+  --sm-meadow-lip: #1F5B0E;
+  --sm-butter: #FDEA85;
+  --sm-ok: #1B7D46;
+  --sm-ok-soft: #E4F7EB;
+  --sm-danger: #C5322D;
+  --sm-danger-soft: #FDECEB;
+
+  /* Decoration-only watercolor chart & sticker swatches */
+  --deco-1: #FB7EAE;
+  --deco-2: #FCD720;
+  --deco-3: #96D642;
+  --deco-4: #5EC0FC;
+  --deco-5: #B1A6F0;
+  --deco-6: #FB9C61;
+
+  --shade-rgb: 42 102 140;
+
+  /* T1: Semantic roles */
+  --bg: var(--sm-sky);
+  --bg-calm: var(--sm-sky-calm);
+  --bg-image: radial-gradient(circle at 18% 8%, rgba(255, 255, 255, 0.42) 0, transparent 34%),
+              radial-gradient(circle at 86% 14%, rgba(255, 255, 255, 0.34) 0, transparent 30%),
+              linear-gradient(180deg, #7CD8FD 0%, #67D0FC 62%, #8CE0FD 100%);
+  --surface: var(--sm-paper);
+  --surface-elevated: #FFFDF7;
+  --surface-muted: var(--sm-paper-warm);
+  --ink: var(--sm-walnut);
+  --ink-2: var(--sm-walnut-2);
+  --ink-sub: var(--sm-walnut-sub);
+  --interactive: var(--sm-cobalt);
+  --primary: var(--sm-meadow-cta);
+  --primary-hover: #368E1C;
+  --primary-press: #236410;
+  --primary-fg: #FFFFFF;
+  --highlight: var(--sm-butter);
+  --ok: var(--sm-ok);
+  --ok-bg: var(--sm-ok-soft);
+  --danger: var(--sm-danger);
+  --danger-bg: var(--sm-danger-soft);
+  --border: var(--sm-frame-sky);
+  --border-strong: #56B2E0;
+  --focus: var(--sm-cobalt);
+
+  /* T2: Craft & geometry */
+  --radius-card: 20px;
+  --radius-tile: 14px;
+  --radius-control: 14px;
+  --radius-pill: 999px;
+  --craft-tilt-max: 1.2deg;
+  --craft-wobble: 1;
+  --craft-offset: 2px;
+  --shadow-k: 1;
+  --shadow-hair: 0 1px 2px rgb(var(--shade-rgb) / calc(0.14 * var(--shadow-k)));
+  --shadow-slip: 0 2px 4px rgb(var(--shade-rgb) / calc(0.16 * var(--shadow-k))), 0 4px 10px -4px rgb(var(--shade-rgb) / calc(0.20 * var(--shadow-k)));
+  --shadow-card: inset 0 0 0 2.5px #FFFDF7, 0 2px 4px rgb(var(--shade-rgb) / calc(0.16 * var(--shadow-k))), 0 10px 20px -10px rgb(var(--shade-rgb) / calc(0.28 * var(--shadow-k)));
+  --shadow-lift: inset 0 0 0 2.5px #FFFDF7, 0 4px 10px rgb(var(--shade-rgb) / calc(0.20 * var(--shadow-k))), 0 16px 28px -10px rgb(var(--shade-rgb) / calc(0.32 * var(--shadow-k)));
+
+  /* T3: Typography */
+  --font-display: "Baloo 2", "Fredoka", "PingFang SC", "Hiragino Sans GB", "YouYuan", rounded, sans-serif;
+  --font-body: "Nunito", "PingFang SC", "HarmonyOS Sans SC", "Hiragino Sans GB", -apple-system, sans-serif;
+  --font-mono: "Baloo 2", ui-rounded, ui-monospace, monospace;
+}
+
+[data-theme="storybook-meadow"] .ftd-card {
+  border-width: 2px;
+}
+[data-theme="storybook-meadow"] .ftd-btn-primary {
+  background: linear-gradient(180deg, var(--sm-meadow-top) 0%, var(--sm-meadow-cta) 100%);
+  border: 1.5px solid #246810;
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.36), 0 3px 0 var(--sm-meadow-lip), 0 8px 14px -6px rgba(31, 91, 14, 0.34);
+}
+[data-theme="storybook-meadow"] .ftd-btn-primary:hover {
+  filter: brightness(1.04);
+}
+[data-theme="storybook-meadow"] .ftd-btn-primary:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 1px 0 var(--sm-meadow-lip);
+}
+[data-theme="storybook-meadow"] .ftd-btn-secondary {
+  border-width: 2px;
+  border-color: var(--sm-frame-sky);
+}
+[data-theme="storybook-meadow"] .ftd-btn-secondary:hover {
+  border-color: var(--sm-cobalt);
+}
+[data-theme="storybook-meadow"][data-density="calm"],
+[data-theme="storybook-meadow"] [data-density="calm"] {
+  --bg: var(--sm-sky-calm);
+  --bg-image: none;
+  --border: #B5E0F5;
+}

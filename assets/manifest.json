@@ -1,0 +1,92 @@
+{
+  "version": "3.2.0",
+  "shared": {
+    "baseErgonomicsCss": "themes/base-ergonomics.css",
+    "scripts": {
+      "themeBundler": "../scripts/theme_bundle.py",
+      "themeAuditor": "../scripts/audit_theme.py"
+    }
+  },
+  "themes": {
+    "looseleaf": {
+      "nameZh": "手写纸质感",
+      "spec": "../themes/looseleaf.md",
+      "bundler": "../scripts/looseleaf_bundle.py",
+      "auditor": "../scripts/audit_looseleaf.py"
+    },
+    "sunny-giggle": {
+      "nameZh": "温暖儿童",
+      "spec": "../themes/sunny-giggle.md",
+      "css": "themes/sunny-giggle.css",
+      "backdrop": "#FFD733",
+      "surface": "#FFFDEE",
+      "ink": "#5C3712",
+      "primary": "#CC3C18"
+    },
+    "storybook-meadow": {
+      "nameZh": "缤纷多彩",
+      "spec": "../themes/storybook-meadow.md",
+      "css": "themes/storybook-meadow.css",
+      "backdrop": "#67D0FC",
+      "surface": "#FDF6E7",
+      "ink": "#4B3429",
+      "primary": "#2E7D17"
+    },
+    "mint-breeze": {
+      "nameZh": "蓝绿清爽",
+      "spec": "../themes/mint-breeze.md",
+      "css": "themes/mint-breeze.css",
+      "backdrop": "#D2F7F9",
+      "surface": "#FFFFFF",
+      "ink": "#1F262A",
+      "primary": "#23282B"
+    },
+    "dreamy-forest": {
+      "nameZh": "梦幻森林",
+      "spec": "../themes/dreamy-forest.md",
+      "css": "themes/dreamy-forest.css",
+      "backdrop": "#FCEEF2",
+      "surface": "#FFFDFB",
+      "ink": "#5C342B",
+      "primary": "#CC3E68"
+    }
+  },
+  "looseleaf": {
+    "source": "https://github.com/kevintngo/looseleaf",
+    "license": "MIT",
+    "tiles": {
+      "relief": { "file": "looseleaf/tiles/relief.png", "cssWidth": 192, "cssHeight": 192, "bytes": 36371 },
+      "slip":   { "file": "looseleaf/tiles/slip.png",   "cssWidth": 128, "cssHeight": 128, "bytes": 20322 },
+      "fibre":  { "file": "looseleaf/tiles/fibre.png",  "cssWidth": 240, "cssHeight": 240, "bytes": 3525 },
+      "cloud":  { "file": "looseleaf/tiles/cloud.png",  "cssWidth": 720, "cssHeight": 720, "bytes": 11669 },
+      "mottle": { "file": "looseleaf/tiles/mottle.png", "cssWidth": 720, "cssHeight": 720, "bytes": 6737 },
+      "linen":  { "file": "looseleaf/tiles/linen.png",  "cssWidth": 160, "cssHeight": 160, "bytes": 34384 },
+      "kraft":  { "file": "looseleaf/tiles/kraft.png",  "cssWidth": 192, "cssHeight": 96,  "bytes": 20826 }
+    },
+    "fonts": [
+      "looseleaf/fonts/KevinSans-Regular.woff2",
+      "looseleaf/fonts/KevinSans-Bold.woff2"
+    ],
+    "engines": {
+      "coreInk": "looseleaf/core-ink.js",
+      "artEngine": "looseleaf/art-engine.js",
+      "chartsInk": "looseleaf/charts-ink.js",
+      "widgetsInk": "looseleaf/widgets-ink.js",
+      "legacyPrimitives": "looseleaf/ink-primitives.js"
+    },
+    "artData": {
+      "icons":       { "file": "looseleaf/art-data/icons.json",       "count": 160 },
+      "doodles":     { "file": "looseleaf/art-data/doodles.json",     "count": 48 },
+      "stickers":    { "file": "looseleaf/art-data/stickers.json",    "count": 96 },
+      "scenes":      { "file": "looseleaf/art-data/scenes.json",      "count": 14 },
+      "mascots":     { "file": "looseleaf/art-data/mascots.json",     "count": 15 },
+      "mascotProps": { "file": "looseleaf/art-data/mascot-props.json", "count": 14 },
+      "catalog":     { "file": "looseleaf/art-data/catalog.json" }
+    },
+    "scripts": {
+      "bundler": "../scripts/looseleaf_bundle.py",
+      "auditor": "../scripts/audit_looseleaf.py",
+      "contrastPairs": "../scripts/contrast-pairs.json"
+    }
+  }
+}

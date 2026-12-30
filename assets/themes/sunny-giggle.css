@@ -1,0 +1,109 @@
+/* Theme #2: sunny-giggle (温暖儿童 · 暖阳童趣绘本)
+ * WCAG 2.1 AA/AAA Verified — Fangao Taste Design v3.2
+ */
+:root[data-theme="sunny-giggle"],
+[data-theme="sunny-giggle"] {
+  /* T0: Palette */
+  --sg-sun: #FFD733;
+  --sg-sun-calm: #FFF8DC;
+  --sg-cream: #FFFDEE;
+  --sg-butter: #FFF5D0;
+  --sg-honey-border: #EDD899;
+  --sg-cocoa: #5C3712;
+  --sg-cocoa-soft: #704619;
+  --sg-cocoa-sub: #835527;
+  --sg-caramel-line: #B9885A;
+  --sg-cobalt: #0056EE;
+  --sg-coral-cta: #CC3C18;
+  --sg-coral-hover: #DF4822;
+  --sg-coral-press: #A82E10;
+  --sg-coral-lip: #95270B;
+  --sg-select: #FFF0B3;
+  --sg-ok: #0D8043;
+  --sg-ok-soft: #E3F7EC;
+  --sg-danger: #C62828;
+  --sg-danger-soft: #FDEAE8;
+
+  /* Decoration-only chart & sticker swatches */
+  --deco-1: #0056EE;
+  --deco-2: #FF5D36;
+  --deco-3: #FFB800;
+  --deco-4: #10B05C;
+  --deco-5: #3B82F6;
+  --deco-6: #9B6BFF;
+
+  --shade-rgb: 112 70 25;
+
+  /* T1: Semantic roles */
+  --bg: var(--sg-sun);
+  --bg-calm: var(--sg-sun-calm);
+  --bg-image: linear-gradient(180deg, #FFE159 0%, #FFD733 100%);
+  --surface: var(--sg-cream);
+  --surface-elevated: #FFFFFF;
+  --surface-muted: var(--sg-butter);
+  --ink: var(--sg-cocoa);
+  --ink-2: var(--sg-cocoa-soft);
+  --ink-sub: var(--sg-cocoa-sub);
+  --interactive: var(--sg-cobalt);
+  --primary: var(--sg-coral-cta);
+  --primary-hover: var(--sg-coral-hover);
+  --primary-press: var(--sg-coral-press);
+  --primary-fg: #FFFFFF;
+  --highlight: var(--sg-select);
+  --ok: var(--sg-ok);
+  --ok-bg: var(--sg-ok-soft);
+  --danger: var(--sg-danger);
+  --danger-bg: var(--sg-danger-soft);
+  --border: var(--sg-honey-border);
+  --border-strong: var(--sg-caramel-line);
+  --focus: var(--sg-cobalt);
+
+  /* T2: Craft & geometry */
+  --radius-card: 22px;
+  --radius-tile: 16px;
+  --radius-control: 14px;
+  --radius-pill: 999px;
+  --craft-tilt-max: 1.5deg;
+  --craft-wobble: 1;
+  --craft-offset: 2px;
+  --shadow-k: 1;
+  --shadow-hair: 0 1px 2px rgb(var(--shade-rgb) / calc(0.12 * var(--shadow-k)));
+  --shadow-slip: 0 2px 0 rgb(var(--shade-rgb) / calc(0.14 * var(--shadow-k))), 0 4px 10px -4px rgb(var(--shade-rgb) / calc(0.18 * var(--shadow-k)));
+  --shadow-card: 0 2px 4px rgb(var(--shade-rgb) / calc(0.10 * var(--shadow-k))), 0 10px 20px -10px rgb(var(--shade-rgb) / calc(0.22 * var(--shadow-k)));
+  --shadow-lift: 0 4px 10px rgb(var(--shade-rgb) / calc(0.14 * var(--shadow-k))), 0 16px 28px -10px rgb(var(--shade-rgb) / calc(0.26 * var(--shadow-k)));
+
+  /* T3: Typography */
+  --font-display: "Fredoka", "Nunito", "PingFang SC", "Hiragino Sans GB", "YouYuan", rounded, sans-serif;
+  --font-body: "Nunito", "PingFang SC", "HarmonyOS Sans SC", "Hiragino Sans GB", -apple-system, sans-serif;
+  --font-mono: "Fredoka", ui-rounded, ui-monospace, monospace;
+}
+
+[data-theme="sunny-giggle"] .ftd-btn-primary {
+  background: var(--sg-coral-cta);
+  border-color: var(--sg-coral-lip);
+  box-shadow: 0 3px 0 var(--sg-coral-lip), 0 8px 14px -6px rgb(var(--shade-rgb) / 0.30);
+}
+[data-theme="sunny-giggle"] .ftd-btn-primary:hover {
+  background: var(--sg-coral-hover);
+}
+[data-theme="sunny-giggle"] .ftd-btn-primary:active {
+  background: var(--sg-coral-press);
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--sg-coral-lip), 0 3px 6px -3px rgb(var(--shade-rgb) / 0.24);
+}
+[data-theme="sunny-giggle"] .ftd-btn-secondary {
+  border-width: 2px;
+  box-shadow: var(--shadow-hair);
+}
+[data-theme="sunny-giggle"] .ftd-btn-secondary:hover {
+  border-color: var(--sg-cobalt);
+}
+[data-theme="sunny-giggle"] .ftd-btn-secondary:active {
+  transform: translateY(1px);
+  background: var(--sg-butter);
+}
+[data-theme="sunny-giggle"][data-density="calm"],
+[data-theme="sunny-giggle"] [data-density="calm"] {
+  --bg: var(--sg-sun-calm);
+  --bg-image: none;
+}

@@ -1,0 +1,107 @@
+/* Theme #4: mint-breeze (蓝绿清爽 · 晴空薄荷极简)
+ * WCAG 2.1 AA/AAA Verified — Fangao Taste Design v3.2
+ */
+:root[data-theme="mint-breeze"],
+[data-theme="mint-breeze"] {
+  /* T0: Palette */
+  --mb-ice-start: #D2F7F9;
+  --mb-mint-mid: #DFFAF2;
+  --mb-mist-end: #EFFBFC;
+  --mb-calm-bg: #ECF9FB;
+  --mb-white: #FFFFFF;
+  --mb-ice-tint: #EAF9FB;
+  --mb-hairline: #B8EBF2;
+  --mb-cyan-edge: #38CBE4;
+  --mb-charcoal: #1F262A;
+  --mb-slate-2: #34424A;
+  --mb-slate-sub: #4E616B;
+  --mb-mist-line: #94A5B1;
+  --mb-cyan-ink: #00748F;
+  --mb-obsidian: #23282B;
+  --mb-obsidian-hover: #343C40;
+  --mb-obsidian-press: #15191B;
+  --mb-select: #C6F4F7;
+  --mb-ok: #137A55;
+  --mb-ok-soft: #E1F8EE;
+  --mb-danger: #BE363E;
+  --mb-danger-soft: #FDEEEF;
+
+  /* Decoration-only chart & cloud swatches */
+  --deco-1: #4DDDF2;
+  --deco-2: #8BEAF4;
+  --deco-3: #71E6B2;
+  --deco-4: #B6FAD6;
+  --deco-5: #D0C7FD;
+  --deco-6: #A7B9FC;
+
+  --shade-rgb: 26 92 108;
+
+  /* T1: Semantic roles */
+  --bg: var(--mb-ice-start);
+  --bg-calm: var(--mb-calm-bg);
+  --bg-image: linear-gradient(155deg, #D2F7F9 0%, #DFFAF2 55%, #EFFBFC 100%);
+  --surface: var(--mb-white);
+  --surface-elevated: #FFFFFF;
+  --surface-muted: var(--mb-ice-tint);
+  --ink: var(--mb-charcoal);
+  --ink-2: var(--mb-slate-2);
+  --ink-sub: var(--mb-slate-sub);
+  --interactive: var(--mb-cyan-ink);
+  --primary: var(--mb-obsidian);
+  --primary-hover: var(--mb-obsidian-hover);
+  --primary-press: var(--mb-obsidian-press);
+  --primary-fg: #FFFFFF;
+  --highlight: var(--mb-select);
+  --ok: var(--mb-ok);
+  --ok-bg: var(--mb-ok-soft);
+  --danger: var(--mb-danger);
+  --danger-bg: var(--mb-danger-soft);
+  --border: var(--mb-hairline);
+  --border-strong: var(--mb-cyan-edge);
+  --focus: var(--mb-cyan-ink);
+
+  /* T2: Craft & geometry */
+  --radius-card: 22px;
+  --radius-tile: 16px;
+  --radius-control: 14px;
+  --radius-pill: 999px;
+  --craft-tilt-max: 0deg;
+  --craft-wobble: 0.4;
+  --craft-offset: 0px;
+  --shadow-k: 1;
+  --shadow-hair: 0 1px 2px rgb(var(--shade-rgb) / calc(0.08 * var(--shadow-k)));
+  --shadow-slip: 0 2px 6px rgb(var(--shade-rgb) / calc(0.08 * var(--shadow-k))), 0 4px 10px -4px rgb(var(--shade-rgb) / calc(0.10 * var(--shadow-k)));
+  --shadow-card: 0 1px 2px rgb(var(--shade-rgb) / calc(0.06 * var(--shadow-k))), 0 10px 24px -12px rgb(var(--shade-rgb) / calc(0.16 * var(--shadow-k)));
+  --shadow-lift: 0 4px 10px rgb(var(--shade-rgb) / calc(0.10 * var(--shadow-k))), 0 18px 34px -12px rgb(var(--shade-rgb) / calc(0.20 * var(--shadow-k)));
+
+  /* T3: Typography */
+  --font-display: "Plus Jakarta Sans", "PingFang SC", "HarmonyOS Sans SC", "Hiragino Sans GB", -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", "PingFang SC", "HarmonyOS Sans SC", "Hiragino Sans GB", -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, monospace;
+}
+
+[data-theme="mint-breeze"] .ftd-card {
+  border-width: 1px;
+}
+[data-theme="mint-breeze"] .ftd-btn-primary {
+  background: var(--mb-obsidian);
+  box-shadow: 0 6px 14px -6px rgb(var(--shade-rgb) / 0.28);
+}
+[data-theme="mint-breeze"] .ftd-btn-primary:hover {
+  background: var(--mb-obsidian-hover);
+  transform: translateY(-1px);
+}
+[data-theme="mint-breeze"] .ftd-btn-primary:active {
+  background: var(--mb-obsidian-press);
+  transform: scale(0.985);
+}
+[data-theme="mint-breeze"] .ftd-btn-secondary:hover {
+  border-color: var(--mb-cyan-edge);
+  background: var(--mb-ice-tint);
+}
+[data-theme="mint-breeze"][data-density="calm"],
+[data-theme="mint-breeze"] [data-density="calm"] {
+  --bg: var(--mb-calm-bg);
+  --bg-image: none;
+  --border: #DEF4F7;
+}
